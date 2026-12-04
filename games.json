@@ -1,5 +1,21 @@
 [
   {
+    "id": "wild-time",
+    "title": "WILD TIME",
+    "img": "img/wildtime.jpg",
+    "desc": "集中すると動物がやってくるポモロードタイマー。静かに待つほど珍しい動物に出会える。仲間になった動物は牧場でのんびり暮らす。全49種類。",
+    "links": [
+      {
+        "label": "▶ 遊ぶ",
+        "url": "https://planet-vs-planet.github.io/wild-time/"
+      }
+    ],
+    "video_keywords": [
+      "WILD TIME",
+      "ポモロード"
+    ]
+  },
+  {
     "id": "ikkaku-soudatsusen",
     "title": "一画争奪戦",
     "img": "img/ikkaku.jpg",
