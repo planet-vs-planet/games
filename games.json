@@ -1,5 +1,21 @@
 [
   {
+    "id": "black-prophecy",
+    "title": "黒ノ予言書",
+    "img": "img/black_prophecy.jpg",
+    "desc": "黒い本に指で名前をなぞると、人生の予言が刻まれていく。最後の1ページで全部ひっくり返る。結末は16種類。",
+    "links": [
+      {
+        "label": "▶ 遊ぶ",
+        "url": "https://planet-vs-planet.github.io/black-prophecy/"
+      }
+    ],
+    "video_keywords": [
+      "黒ノ予言書",
+      "名前を書いたら人生が予言された"
+    ]
+  },
+  {
     "id": "wild-time",
     "title": "WILD TIME",
     "img": "img/wildtime.jpg",
